@@ -8,4 +8,11 @@ const products = [
   { name: "Tablet", price: 750, stock: 10 }
 ];
 
+
 // Your code here
+
+const found = products.find ((element) => {
+  return element.stock >0 && element.price < 800;  
+});
+
+console.log (found);

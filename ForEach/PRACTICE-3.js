@@ -7,3 +7,6 @@
 const fruits = ["apple", "banana", "cherry"];
 
 // Your code here
+fruits.forEach ((name, index) => {
+    console.log (`Index ${index}: ${name}`);
+});

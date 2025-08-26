@@ -9,3 +9,7 @@ const users = [
 ];
 
 // Your code here
+const onlyName = users.map ((namess) => {
+  return namess.name;
+});
+console.log (onlyName);

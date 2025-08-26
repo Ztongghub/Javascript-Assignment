@@ -14,3 +14,9 @@ const products = [
 ];
 
 // Your code here
+const result = products.filter ((item) => {
+  if ( item.price < 800 && item.stock > 0) {
+    return `name: ${item.name}, price: ${item.price}, stock: ${item.stock}`;
+  }
+});
+console.log (result);

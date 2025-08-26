@@ -9,3 +9,8 @@ const products = [
 ];
 
 // Your code here
+const toString = products.map ((string) => {
+  return `${string.name}: ${string.price}`;
+});
+
+console.log (toString);

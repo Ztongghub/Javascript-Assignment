@@ -3,6 +3,13 @@
 // Expected Output: cherry
 // Hint: Use startsWith to find the fruit's name starting letter
 
+// Your code here
 const fruits = ['apple', 'banana', 'cherry', 'date'];
 
-// Your code here
+const found = fruits.find ((element) => {
+    return element > 'c';
+});
+
+const foundsss = fruits.find (x => x[0] ==='c')
+console.log (found);
+console.log (foundsss);

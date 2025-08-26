@@ -14,3 +14,9 @@ const users = [
 ];
 
 // Your code here
+users.forEach ((string) => {
+  if ( string.active === false) {
+    string.active = true;
+  }
+  console.log (`Name: ${string.name}, active: ${string.active}`);
+});

@@ -8,3 +8,11 @@ const students = [
 ];
 
 // Your code here
+const Avr = students.map ((Average) => {
+  let average = 0
+  for ( let i = 0; i < Average.scores.length; i++) 
+    average += Average.scores[i];
+  return  average/ 3;
+});
+
+console.log (Avr);

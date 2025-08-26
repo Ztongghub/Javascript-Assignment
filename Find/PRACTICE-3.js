@@ -9,3 +9,11 @@ const fruits = [
 ];
 
 // Your code here
+const found = fruits.find ((element) => {
+  return element.name ==="banana";
+});
+
+const founds = fruits.find (x => x.name === "banana");
+
+console.log (found);
+console.log (founds);

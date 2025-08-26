@@ -5,3 +5,5 @@
 const numbers = [5, 12, 8, 130, 44];
 
 // Your code here
+const result = numbers.filter( x => x > 10)
+console.log (result);

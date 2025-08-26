@@ -5,3 +5,8 @@
 const ages = [12, 18, 25, 16];
 
 // Your code here
+const AdultOrNot = ages.map ((adult_age) => {
+    return (adult_age >= 18) ? "true" : "false";
+});
+
+console.log (AdultOrNot);

@@ -5,3 +5,6 @@
 const numbers = [10, 20, 30, 40];
 
 // Your code here
+let total = 0;
+numbers.forEach ( x => total += x);
+console.log (total);

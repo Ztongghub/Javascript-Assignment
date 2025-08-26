@@ -5,3 +5,5 @@
 const numbers = [10, 20, 30];
 
 // Your code here
+const toStringWithUSD = numbers.map ( number => number + ' USD');
+console.log (toStringWithUSD);

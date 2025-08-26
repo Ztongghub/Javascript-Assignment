@@ -13,3 +13,10 @@ const users = [
 ];
 
 // Your code here
+const result = users.filter((names) => {
+  if (names.active === true) {
+    return `name: ${names.name}, active: ${names.active}`;
+  }
+});
+
+console.log (result);

@@ -46,23 +46,31 @@ function renderMovies(movies) {
   // Example:
   filteredMovies = movies.filter(movie => movie.id / 1 == movie.id);
 
-  // 1. Get all TV Series only (Type = TV Series)
-
+  // 1. Get all TV Series only (movies.type = TV Series)
+  filteredMovies = movies.filter (movie => movie.type === "TV Series");
 
   // 2. Get all movies longer then 120 minutes
-  
+  filteredMovies = movies.filter (movie => movie.duration > 120);
   
   // 3. Get all movies with genre "Animation"
-
+  filteredMovies = movies.filter ((movie)=> {
+    for (let i = 0; i< movie.genres.length; i++) {
+      if (movie.genres[i] === "Animation") {
+        return true;
+      }
+    }
+    return false;
+  });
+  // filteredMovies = movies.filter (movie => movie.genres.includes("Animation"));
 
   // 4. Get all sci-fi movies with rating above 8.0
-
+  filteredMovies = movies.filter (movie => movie.rating > 8);
 
   // 5. Get all movies made between 2010 and 2020
-
+  filteredMovies = movies.filter (movie => movie.year >= 2010 && movie.year <= 2020);
 
   // 6. Find all Animation movies after 2015 with rating > 8.0
-
+  filteredMovies = movies.filter (movie => movie.genres.includes("Animation") && movie.year > 2015 && movie.rating > 8);
 
 
 

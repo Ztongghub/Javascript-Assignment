@@ -5,3 +5,10 @@
 const numbers = [10, 20, 30, 40, 50];
 
 // Your code here
+const result = numbers.filter ((num, index) => {
+    if (index % 2=== 0) {
+        return num;
+    }
+});
+
+console.log(result);
